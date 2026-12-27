@@ -1,0 +1,170 @@
+{
+  "pack-numbers": {
+    "file": "/medals/models/pack-numbers.glb",
+    "bytes": 988808,
+    "triangles": 26284,
+    "parts": 2
+  },
+  "pack-heaven-earth": {
+    "file": "/medals/models/pack-heaven-earth.glb",
+    "bytes": 1455448,
+    "triangles": 34394,
+    "parts": 3
+  },
+  "pack-body": {
+    "file": "/medals/models/pack-body.glb",
+    "bytes": 907896,
+    "triangles": 21920,
+    "parts": 3
+  },
+  "pack-family": {
+    "file": "/medals/models/pack-family.glb",
+    "bytes": 1189124,
+    "triangles": 26152,
+    "parts": 3
+  },
+  "pack-animals": {
+    "file": "/medals/models/pack-animals.glb",
+    "bytes": 1182180,
+    "triangles": 27112,
+    "parts": 3
+  },
+  "pack-daily-life": {
+    "file": "/medals/models/pack-daily-life.glb",
+    "bytes": 1604560,
+    "triangles": 35196,
+    "parts": 3
+  },
+  "pack-position-size": {
+    "file": "/medals/models/pack-position-size.glb",
+    "bytes": 1423400,
+    "triangles": 31288,
+    "parts": 4
+  },
+  "pack-actions": {
+    "file": "/medals/models/pack-actions.glb",
+    "bytes": 1353060,
+    "triangles": 28160,
+    "parts": 3
+  },
+  "m-first": {
+    "file": "/medals/models/m-first.glb",
+    "bytes": 1024932,
+    "triangles": 22240,
+    "parts": 2
+  },
+  "m-ten": {
+    "file": "/medals/models/m-ten.glb",
+    "bytes": 1137424,
+    "triangles": 27360,
+    "parts": 3
+  },
+  "m-half": {
+    "file": "/medals/models/m-half.glb",
+    "bytes": 916116,
+    "triangles": 20396,
+    "parts": 3
+  },
+  "m-all": {
+    "file": "/medals/models/m-all.glb",
+    "bytes": 833536,
+    "triangles": 18856,
+    "parts": 3
+  },
+  "m-streak3": {
+    "file": "/medals/models/m-streak3.glb",
+    "bytes": 1364148,
+    "triangles": 32392,
+    "parts": 3
+  },
+  "m-streak7": {
+    "file": "/medals/models/m-streak7.glb",
+    "bytes": 953664,
+    "triangles": 20840,
+    "parts": 3
+  },
+  "m-five": {
+    "file": "/medals/models/m-five.glb",
+    "bytes": 788576,
+    "triangles": 17684,
+    "parts": 3
+  },
+  "m-review": {
+    "file": "/medals/models/m-review.glb",
+    "bytes": 1401380,
+    "triangles": 33648,
+    "parts": 3
+  },
+  "h-story": {
+    "file": "/medals/models/h-story.glb",
+    "bytes": 1391872,
+    "triangles": 32812,
+    "parts": 3
+  },
+  "h-listen": {
+    "file": "/medals/models/h-listen.glb",
+    "bytes": 1297284,
+    "triangles": 29392,
+    "parts": 3
+  },
+  "h-pen": {
+    "file": "/medals/models/h-pen.glb",
+    "bytes": 1154468,
+    "triangles": 24508,
+    "parts": 3
+  },
+  "h-brush": {
+    "file": "/medals/models/h-brush.glb",
+    "bytes": 1356192,
+    "triangles": 28564,
+    "parts": 2
+  },
+  "h-family": {
+    "file": "/medals/models/h-family.glb",
+    "bytes": 1614168,
+    "triangles": 34656,
+    "parts": 2
+  },
+  "h-daily10": {
+    "file": "/medals/models/h-daily10.glb",
+    "bytes": 1141112,
+    "triangles": 27700,
+    "parts": 3
+  },
+  "h-collector": {
+    "file": "/medals/models/h-collector.glb",
+    "bytes": 1081528,
+    "triangles": 23532,
+    "parts": 3
+  },
+  "h-master": {
+    "file": "/medals/models/h-master.glb",
+    "bytes": 1211888,
+    "triangles": 26376,
+    "parts": 3
+  },
+  "f-coRead7": {
+    "file": "/medals/models/f-coRead7.glb",
+    "bytes": 1198816,
+    "triangles": 28800,
+    "parts": 3
+  },
+  "f-coTrace10": {
+    "file": "/medals/models/f-coTrace10.glb",
+    "bytes": 1409620,
+    "triangles": 29260,
+    "parts": 3
+  },
+  "f-nightReader": {
+    "file": "/medals/models/f-nightReader.glb",
+    "bytes": 937740,
+    "triangles": 21056,
+    "parts": 3
+  },
+  "f-graduate": {
+    "file": "/medals/models/f-graduate.glb",
+    "bytes": 1455516,
+    "triangles": 32848,
+    "parts": 4
+  }
+}
